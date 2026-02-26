@@ -12,9 +12,8 @@ export default function Footer() {
             </p>
 
             <div className="flex items-center gap-2 text-[15px] text-neutral-500">
-              <span>Built with Next.js & Tailwind CSS</span>
               <span>|</span>
-              <span>Andy - {currentYear}</span>
+              <span>Andy - 2025 </span>
             </div>
           </div>
           {/* Mobile layout - vertical */}
@@ -24,8 +23,7 @@ export default function Footer() {
             </p>
 
             <div className="flex flex-col items-center gap-1 text-[13px] text-neutral-500">
-              <span>Built with Next.js & Tailwind CSS</span>
-              <span>Andy - {currentYear}</span>
+              <span>Andy - 2025 </span>
             </div>
           </div>
         </div>

@@ -100,8 +100,8 @@ const projects: Project[] = [
 export default function Projects() {
   return (
     <section id="projects" className="w-full">
-      <div className="w-full">
-        <div className="flex items-center justify-between mb-8">
+      <div className="w-full flex flex-col gap-5">
+        <div className="flex items-center justify-between mb-4">
           <h2 className="text-[17px] font-medium tracking-tight">Projects</h2>
 
           <a
