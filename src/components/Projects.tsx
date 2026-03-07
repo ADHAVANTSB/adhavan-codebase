@@ -71,15 +71,17 @@ const projects: Project[] = [
   },
   {
     icon: "/favicon_music.ico",
-    title: " Music Playlist Manager (En desarrollo)",
+    title: " Music Playlist Manager",
     description:
       "Aplicación para crear playlists personalizadas y organizar canciones usando datos de una API pública.",
-    projectLink: "#",
-    link: "#",
+    projectLink: "https://music-playlist-delta.vercel.app/",
+    link: "https://github.com/andydevsoftware/music-player",
     tags: [
-      { name: "Turborepo", icon: "/turborepo-icon-dark.svg" },
-      { name: "Tauri", icon: "/tauri.svg" },
-      { name: "React", icon: "/reactjs.svg" },
+      { name: "Next.js", icon: "/nextjs_icon_dark.svg" },
+      { name: "Tailwind CSS", icon: "/tailwind.svg" },
+      { name: "TypeScript", icon: "/typescript.svg" },
+
+      { name: "iTunes API", icon: "/itunes.svg" },
     ],
   },
   {
