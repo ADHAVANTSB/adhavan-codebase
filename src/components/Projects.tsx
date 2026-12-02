@@ -15,86 +15,74 @@ interface Project {
 const projects: Project[] = [
   {
     icon: "/todo.svg",
-    title: "To do list",
+    title: "Dial Care",
     description:
-      "✅ Aplicación para la gestión de tareas con enfoque en organización diaria y productividad personal.",
-    badge: "updated",
-    projectLink: "https://todo-app-inky-five-33.vercel.app/",
-    link: "https://github.com/andydevsoftware/todo-app",
+      "Healthcare appointment booking platform built with Angular, .NET APIs, SQL Server and Azure.",
+    badge: "work project",
+    link: "#",
     tags: [
-      { name: "Next.js", icon: "/nextjs_icon_dark.svg" },
-      { name: "TypeScript", icon: "/typescript.svg" },
-      { name: "Tailwind CSS", icon: "/tailwind.svg" },
+      { name: "Angular", icon: "/angular.svg" },
+      { name: ".NET 8", icon: "/dotnet.svg" },
+      { name: "SQL Server", icon: "/sqlserver.svg" },
+      { name: "Azure", icon: "/azure.svg" },
     ],
   },
   {
     icon: "/finance.svg",
-    title: "Personal Finance Dashboard",
+    title: "Power BI Dashboard",
     description:
-      "Panel para el control y análisis de finanzas personales mediante visualización de ingresos y gastos.",
-    projectLink: "https://personal-finance-dashboard-rosy-sigma.vercel.app/",
-    link: "https://github.com/andydevsoftware/personal-finance-dashboard",
+      "Business intelligence dashboard with semantic models over SQL Server and Microsoft Fabric data.",
+    link: "#",
     tags: [
-      { name: "Next.js", icon: "/nextjs_icon_dark.svg" },
-      { name: "React", icon: "/reactjs.svg" },
-      { name: "TypeScript", icon: "/typescript.svg" },
-      { name: "Tailwind CSS", icon: "/tailwind.svg" },
-    ],
-  },
-  {
-    icon: "/favicon_mf.ico",
-    title: "Movie Finder",
-    description:
-      "Aplicación para descubrir y buscar películas utilizando una API externa.",
-    projectLink: "https://movie-finder-phi-two.vercel.app/",
-    link: "https://github.com/andydevsoftware/movie-finder",
-    tags: [
-      { name: "React", icon: "/reactjs.svg" },
-      { name: "Next.js", icon: "/nextjs_icon_dark.svg" },
-      { name: "TypeScript", icon: "/typescript.svg" },
-      { name: "Tailwind CSS", icon: "/tailwind.svg" },
+      { name: "Power BI", icon: "/powerbi.svg" },
+      { name: "Microsoft Fabric", icon: "/fabric.svg" },
+      { name: "SQL Server", icon: "/sqlserver.svg" },
     ],
   },
   {
     icon: "/favicon_carrito.ico",
-    title: "E-Commerce Store",
+    title: "AI Chocolate Shop",
     description:
-      "Plataforma de tienda con catálogo de productos y carrito de compras.",
-    projectLink: "https://ecommerce-store-xi-one.vercel.app/",
-    link: "https://github.com/andydevsoftware/ecommerce-store",
+      "E-commerce chatbot that helps customers browse products and get instant answers through AI.",
+    link: "https://github.com/ADHAVANTSB/AI_chocolate_shop_chat_bot",
     tags: [
-      { name: "React", icon: "/reactjs.svg" },
-      { name: "Next.js", icon: "/nextjs_icon_dark.svg" },
-      { name: "TypeScript", icon: "/typescript.svg" },
-      { name: "Tailwind CSS", icon: "/tailwind.svg" },
+      { name: "Python", icon: "/python.svg" },
+      { name: "AI", icon: "/ai.svg" },
     ],
   },
   {
     icon: "/favicon_music.ico",
-    title: " Music Playlist Manager",
+    title: "Nakshatra",
     description:
-      "Aplicación para crear playlists personalizadas y organizar canciones usando datos de una API pública.",
-    projectLink: "https://music-playlist-delta.vercel.app/",
-    link: "https://github.com/andydevsoftware/music-player",
+      "Interactive digital platform built with Angular and TypeScript for a smooth, responsive experience.",
+    link: "https://github.com/ADHAVANTSB/nakshatra-app",
     tags: [
-      { name: "Next.js", icon: "/nextjs_icon_dark.svg" },
-      { name: "Tailwind CSS", icon: "/tailwind.svg" },
+      { name: "Angular", icon: "/angular.svg" },
       { name: "TypeScript", icon: "/typescript.svg" },
-
-      { name: "iTunes API", icon: "/itunes.svg" },
+    ],
+  },
+  {
+    icon: "/favicon_mf.ico",
+    title: "Aval AI Assistant",
+    description:
+      "Bilingual AI voice assistant that listens and responds in English and Tamil.",
+    link: "https://github.com/ADHAVANTSB/aval-speak-listen-do",
+    tags: [
+      { name: "React", icon: "/reactjs.svg" },
+      { name: "TypeScript", icon: "/typescript.svg" },
+      { name: "AI", icon: "/ai.svg" },
     ],
   },
   {
     icon: "/favicon_fac.ico",
-    title: "Invoice Manager (En desarrollo)",
+    title: "Document Extraction API",
     description:
-      "Aplicación para registrar clientes, generar facturas y exportarlas en PDF, con filtros y estado de pago.",
-    projectLink: "#",
+      "API that turns documents into structured data using Python, FastAPI and Azure Form Recognizer.",
     link: "#",
     tags: [
-      { name: "Next.js", icon: "/nextjs_icon_dark.svg" },
-      { name: "T3 Stack", icon: "/t3-light.svg" },
-      { name: "Prisma", icon: "/prisma.svg" },
+      { name: "Python", icon: "/python.svg" },
+      { name: "FastAPI", icon: "/fastapi.svg" },
+      { name: "Azure", icon: "/azure.svg" },
     ],
   },
 ];
@@ -107,7 +95,7 @@ export default function Projects() {
           <h2 className="text-[17px] font-medium tracking-tight">Projects</h2>
 
           <a
-            href="https://github.com/andydevsoftware"
+            href="https://github.com/ADHAVANTSB"
             target="_blank"
             rel="noopener noreferrer"
             className="text-[13px] text-neutral-400 hover:text-white transition-colors flex items-center gap-1.5"

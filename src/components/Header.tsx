@@ -59,14 +59,14 @@ export default function Header() {
             href="/"
             className="text-base font-semibold hover:text-neutral-400 transition-colors"
           >
-            andy.dev
+            adhavan.dev
           </a>
 
           {/* ICONS */}
           <div className="flex items-center gap-5">
             {/* LinkedIn */}
             <a
-              href="https://www.linkedin.com/in/andy-sebastian-avenda%C3%B1o-ramirez-3a5993337/"
+              href="https://www.linkedin.com/in/adhavan-tsb"
               target="_blank"
               rel="noopener noreferrer"
               className="text-neutral-400 hover:text-white transition-colors"
@@ -92,7 +92,7 @@ export default function Header() {
 
             {/* GitHub */}
             <a
-              href="https://github.com/andydevsoftware"
+              href="https://github.com/ADHAVANTSB"
               target="_blank"
               rel="noopener noreferrer"
               className="text-neutral-400 hover:text-white transition-colors"

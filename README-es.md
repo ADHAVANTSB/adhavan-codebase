@@ -1,16 +1,7 @@
-# 💻 Portafolio Personal – Andy Avendaño
+# 💻 Portafolio Personal – Adhavan T S B
 
 Portafolio web moderno y minimalista construido con Next.js, React, TypeScript y Tailwind CSS.
-Este proyecto muestra mis habilidades frontend con un enfoque en diseño limpio, diseño responsivo y componentes reutilizables.
-
----
-
-## ✨ Demo en Vivo
-
-🔗 Demo en Vivo: https://andydevsoftware.vercel.app/
-
-![Escritorio](image.png)
-![Móvil](image-1.png)
+Este proyecto muestra mis habilidades full-stack con un enfoque en diseño limpio, diseño responsivo y componentes reutilizables.
 
 ---
 
@@ -55,7 +46,7 @@ Diseño limpio y fácil de leer
 Cuadrícula de tecnologías con categorías
 Iconos de tecnologías
 Efectos al pasar el cursor sobre tarjetas
-Organizadas por Frontend, Lenguaje, Estilos, Base de Datos, Herramientas
+Organizadas por Frontend, Lenguaje, Backend, Base de Datos, Cloud, Herramientas
 Inversión de color en modo claro para mejor contraste
 
 ### 📄 Pie de Página
@@ -189,27 +180,27 @@ Este proyecto fue construido para:
 
 ## 📦 Proyectos Destacados Incluidos
 
-- To Do List - Aplicación de gestión de tareas
+- Dial Care - Plataforma de reserva de citas médicas
 
-- Personal Finance Dashboard - Panel de finanzas personales
+- Power BI Dashboard - Informes de business intelligence
 
-- Movie Finder - Búsqueda de películas con API
+- AI Chocolate Shop - Chatbot de IA para e-commerce
 
-- E-Commerce Store - Tienda en línea con carrito de compras
+- Nakshatra - Plataforma digital interactiva
 
-- Music Playlist Manager - Gestor de listas de reproducción (En desarrollo)
+- Aval AI Assistant - Asistente de voz en tamil e inglés
 
-- Invoice Manager - Sistema de facturación (En desarrollo)
+- Document Extraction API - Extracción de datos con Azure Form Recognizer
 
 ---
 
 ## 👤 Autor
 
-Andy Sebastian Avendaño Ramirez
-Desarrollador Web
+Adhavan T S B
+Software Engineer | .NET Full Stack Developer
 
 ```
-💼 LinkedIn: https://www.linkedin.com/in/andy-sebastian-avenda%C3%B1o-ramirez-3a5993337/
-🐱 GitHub: https://github.com/andydevsoftware
-🌐 Portafolio: https://andydevsoftware.vercel.app/
+💼 LinkedIn: https://www.linkedin.com/in/adhavan-tsb
+🐱 GitHub: https://github.com/ADHAVANTSB
+📧 Email: adhavan955@gmail.com
 ```

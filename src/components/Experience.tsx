@@ -8,19 +8,19 @@ interface ExperienceItem {
 
 const experiences: ExperienceItem[] = [
   {
-    period: "2025 — Present",
-    title: "Software Developer",
-    company: "Corporación IBGROUP",
+    period: "Dec 2024 — Present",
+    title: "Software Engineer (.NET Full Stack Developer)",
+    company: "TechStar Group",
     description:
-      "Apoyo en el desarrollo y mantenimiento de aplicaciones web usando PHP y Laravel, colaborando en la implementación de nuevas funcionalidades, consumo básico de APIs y mejora del rendimiento del sistema.",
+      "Developing Angular modules and .NET APIs for the Carrington patient appointment booking system, integrating SQL Server and Azure services while supporting internal enterprise applications.",
     companyUrl: "#",
   },
   {
-    period: "2023 — 2024",
-    title: "Freelance Developer",
-    company: "Proyectos Independientes",
+    period: "May 2024 — Nov 2024",
+    title: "GenAI Trainee",
+    company: "PALGenie Technologies",
     description:
-      "Desarrollo de sitios web y aplicaciones a medida para clientes, enfocado en frontend, implementación de funcionalidades personalizadas y optimización de la experiencia de usuario.",
+      "Built dashboard authentication and document extraction APIs using Python, FastAPI and Azure Form Recognizer.",
   },
 ];
 

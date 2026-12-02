@@ -7,17 +7,13 @@ interface Technology {
 }
 
 const technologies: Technology[] = [
-  { name: "React", icon: "/reactjs.svg", category: "Frontend" },
-  { name: "Next.js", icon: "/nextjs_icon_dark.svg", category: "Frontend" },
-  {
-    name: "TypeScript",
-    icon: "/typescript.svg",
-    category: "Language",
-  },
-  { name: "Tailwind CSS", icon: "/tailwind.svg", category: "Styling" },
-  { name: "JavaScript", icon: "/javascript_1.svg", category: "Language" },
-  { name: "CSS", icon: "/css_icon.svg", category: "Styling" },
+  { name: "Angular", icon: "/angular.svg", category: "Frontend" },
+  { name: "TypeScript", icon: "/typescript.svg", category: "Language" },
+  { name: "C#", icon: "/csharp.svg", category: "Language" },
+  { name: ".NET 8", icon: "/dotnet.svg", category: "Backend" },
+  { name: "SQL Server", icon: "/sqlserver.svg", category: "Database" },
   { name: "MySQL", icon: "/mysql.svg", category: "Database" },
+  { name: "Azure", icon: "/azure.svg", category: "Cloud" },
   { name: "Git", icon: "/github_dark.svg", category: "Tools" },
 ];
 
@@ -25,11 +21,11 @@ export default function Technologies() {
   return (
     <section id="technologies">
       <h2 className="text-lg font-semibold mb-6 tracking-tight">
-        Tecnologías que domino
+        Technologies I work with
       </h2>
 
       <p className="max-w-xl text-neutral-400 text-sm mb-12 leading-relaxed">
-        Herramientas y tecnologías con las que trabajo actualmente.
+        Tools and technologies I use to build enterprise applications.
       </p>
 
       <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-4 ">

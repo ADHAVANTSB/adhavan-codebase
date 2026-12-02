@@ -13,7 +13,7 @@ export default function Footer() {
 
             <div className="flex items-center gap-2 text-[15px] text-neutral-500">
               <span>|</span>
-              <span>Andy - 2025 </span>
+              <span>Adhavan - 2026 </span>
             </div>
           </div>
           {/* Mobile layout - vertical */}
@@ -23,7 +23,7 @@ export default function Footer() {
             </p>
 
             <div className="flex flex-col items-center gap-1 text-[13px] text-neutral-500">
-              <span>Andy - 2025 </span>
+              <span>Adhavan - 2026 </span>
             </div>
           </div>
         </div>

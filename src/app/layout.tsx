@@ -4,22 +4,19 @@ import { ThemeProvider } from "@/components/ThemeProvider";
 import "./globals.css";
 
 export const metadata = {
-  title: "Andy Avendaño | Frontend Developer",
+  title: "Adhavan T S B | Software Engineer & .NET Full Stack Developer",
   description:
-    "Frontend Developer especializado en React, Next.js y Tailwind CSS. Portafolio con proyectos web modernos, responsivos y enfocados en UI/UX.",
+    "Software Engineer with 2+ years of experience building enterprise applications with Angular, .NET, SQL Server and Microsoft Azure.",
   openGraph: {
-    title: "Andy Avendaño | Frontend Developer",
+    title: "Adhavan T S B | Software Engineer & .NET Full Stack Developer",
     description:
-      "Frontend Developer especializado en React, Next.js y Tailwind CSS. Portafolio con proyectos web modernos, responsivos y enfocados en UI/UX.",
-    url: "https://andydevsoftware.vercel.app/",
-    siteName: "Andy Avendaño · Software Developer",
-    locale: "es_PE",
+      "Software Engineer with 2+ years of experience building enterprise applications with Angular, .NET, SQL Server and Microsoft Azure.",
+    url: "https://github.com/ADHAVANTSB",
+    siteName: "Adhavan T S B · Software Engineer",
+    locale: "en_IN",
     type: "website",
   },
 
-  verification: {
-    google: "_BRN5ohpiwBvApGIYjRenjdaPpZm-6dwQQGS0Qykkts",
-  },
   icons: {
     icon: "/favicon_dev.ico",
     shortcut: "/favicon_dev.ico",
@@ -33,7 +30,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="es" className={`${GeistSans.variable} ${GeistMono.variable}`}>
+    <html lang="en" className={`${GeistSans.variable} ${GeistMono.variable}`}>
       <body className="font-geist antialiased">
         <ThemeProvider>{children}</ThemeProvider>
       </body>

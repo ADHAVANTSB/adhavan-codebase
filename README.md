@@ -1,16 +1,7 @@
-# 💻 Personal Portfolio – Andy Avendaño
+# 💻 Personal Portfolio – Adhavan T S B
 
 Modern and minimalist web portfolio built with Next.js, React, TypeScript, and Tailwind CSS.
-This project showcases my frontend skills with a focus on clean layout, responsive design, and reusable components.
-
----
-
-## ✨ Live Demo
-
-🔗 Live Demo: https://andydevsoftware.vercel.app/
-
-![Desktop](image.png)
-![Mobile](image-1.png)
+This project showcases my full-stack skills with a focus on clean layout, responsive design, and reusable components.
 
 ---
 
@@ -55,7 +46,7 @@ Clean and easy-to-read design
 Technology grid with categories
 Technology icons
 Hover effects on cards
-Organized by Frontend, Language, Styling, Database, Tools
+Organized by Frontend, Language, Backend, Database, Cloud, Tools
 Color inversion in light mode for better contrast
 
 ### 📄 Footer
@@ -189,27 +180,27 @@ This project was built to:
 
 ## 📦 Featured Projects Included
 
-- To Do List - Task management application
+- Dial Care - Healthcare appointment booking platform
 
-- Personal Finance Dashboard - Personal finance panel
+- Power BI Dashboard - Business intelligence reporting
 
-- Movie Finder - Movie search with API
+- AI Chocolate Shop - E-commerce AI chatbot
 
-- E-Commerce Store - Online store with shopping cart
+- Nakshatra - Interactive digital platform
 
-- Music Playlist Manager - Playlist manager (In development)
+- Aval AI Assistant - Tamil and English voice assistant
 
-- Invoice Manager - Invoicing system (In development)
+- Document Extraction API - Document data extraction with Azure Form Recognizer
 
 ---
 
 ## 👤 Author
 
-Andy Sebastian Avendaño Ramirez
-Web Developer
+Adhavan T S B
+Software Engineer | .NET Full Stack Developer
 
 ```
-💼 LinkedIn: https://www.linkedin.com/in/andy-sebastian-avenda%C3%B1o-ramirez-3a5993337/
-🐱 GitHub: https://github.com/andydevsoftware
-🌐 Portfolio: https://andydevsoftware.vercel.app/
+💼 LinkedIn: https://www.linkedin.com/in/adhavan-tsb
+🐱 GitHub: https://github.com/ADHAVANTSB
+📧 Email: adhavan955@gmail.com
 ```
