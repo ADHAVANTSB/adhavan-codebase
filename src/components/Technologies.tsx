@@ -7,14 +7,14 @@ interface Technology {
 }
 
 const technologies: Technology[] = [
-  { name: "Angular", icon: "/angular.svg", category: "Frontend" },
-  { name: "TypeScript", icon: "/typescript.svg", category: "Language" },
-  { name: "C#", icon: "/csharp.svg", category: "Language" },
-  { name: ".NET 8", icon: "/dotnet.svg", category: "Backend" },
-  { name: "SQL Server", icon: "/sqlserver.svg", category: "Database" },
-  { name: "MySQL", icon: "/mysql.svg", category: "Database" },
-  { name: "Azure", icon: "/azure.svg", category: "Cloud" },
-  { name: "Git", icon: "/github_dark.svg", category: "Tools" },
+  { name: "Angular", icon: "/adhavan-codebase/angular.svg", category: "Frontend" },
+  { name: "TypeScript", icon: "/adhavan-codebase/typescript.svg", category: "Language" },
+  { name: "C#", icon: "/adhavan-codebase/csharp.svg", category: "Language" },
+  { name: ".NET 8", icon: "/adhavan-codebase/dotnet.svg", category: "Backend" },
+  { name: "SQL Server", icon: "/adhavan-codebase/sqlserver.svg", category: "Database" },
+  { name: "MySQL", icon: "/adhavan-codebase/mysql.svg", category: "Database" },
+  { name: "Azure", icon: "/adhavan-codebase/azure.svg", category: "Cloud" },
+  { name: "Git", icon: "/adhavan-codebase/github_dark.svg", category: "Tools" },
 ];
 
 export default function Technologies() {

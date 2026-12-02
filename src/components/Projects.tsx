@@ -14,75 +14,75 @@ interface Project {
 
 const projects: Project[] = [
   {
-    icon: "/todo.svg",
+    icon: "/adhavan-codebase/todo.svg",
     title: "Dial Care",
     description:
       "Healthcare appointment booking platform built with Angular, .NET APIs, SQL Server and Azure.",
     badge: "work project",
     link: "#",
     tags: [
-      { name: "Angular", icon: "/angular.svg" },
-      { name: ".NET 8", icon: "/dotnet.svg" },
-      { name: "SQL Server", icon: "/sqlserver.svg" },
-      { name: "Azure", icon: "/azure.svg" },
+      { name: "Angular", icon: "/adhavan-codebase/angular.svg" },
+      { name: ".NET 8", icon: "/adhavan-codebase/dotnet.svg" },
+      { name: "SQL Server", icon: "/adhavan-codebase/sqlserver.svg" },
+      { name: "Azure", icon: "/adhavan-codebase/azure.svg" },
     ],
   },
   {
-    icon: "/finance.svg",
+    icon: "/adhavan-codebase/finance.svg",
     title: "Power BI Dashboard",
     description:
       "Business intelligence dashboard with semantic models over SQL Server and Microsoft Fabric data.",
     link: "#",
     tags: [
-      { name: "Power BI", icon: "/powerbi.svg" },
-      { name: "Microsoft Fabric", icon: "/fabric.svg" },
-      { name: "SQL Server", icon: "/sqlserver.svg" },
+      { name: "Power BI", icon: "/adhavan-codebase/powerbi.svg" },
+      { name: "Microsoft Fabric", icon: "/adhavan-codebase/fabric.svg" },
+      { name: "SQL Server", icon: "/adhavan-codebase/sqlserver.svg" },
     ],
   },
   {
-    icon: "/favicon_carrito.ico",
+    icon: "/adhavan-codebase/favicon_carrito.ico",
     title: "AI Chocolate Shop",
     description:
       "E-commerce chatbot that helps customers browse products and get instant answers through AI.",
     link: "https://github.com/ADHAVANTSB/AI_chocolate_shop_chat_bot",
     tags: [
-      { name: "Python", icon: "/python.svg" },
-      { name: "AI", icon: "/ai.svg" },
+      { name: "Python", icon: "/adhavan-codebase/python.svg" },
+      { name: "AI", icon: "/adhavan-codebase/ai.svg" },
     ],
   },
   {
-    icon: "/favicon_music.ico",
+    icon: "/adhavan-codebase/favicon_music.ico",
     title: "Nakshatra",
     description:
       "Interactive digital platform built with Angular and TypeScript for a smooth, responsive experience.",
     link: "https://github.com/ADHAVANTSB/nakshatra-app",
     tags: [
-      { name: "Angular", icon: "/angular.svg" },
-      { name: "TypeScript", icon: "/typescript.svg" },
+      { name: "Angular", icon: "/adhavan-codebase/angular.svg" },
+      { name: "TypeScript", icon: "/adhavan-codebase/typescript.svg" },
     ],
   },
   {
-    icon: "/favicon_mf.ico",
+    icon: "/adhavan-codebase/favicon_mf.ico",
     title: "Aval AI Assistant",
     description:
       "Bilingual AI voice assistant that listens and responds in English and Tamil.",
     link: "https://github.com/ADHAVANTSB/aval-speak-listen-do",
     tags: [
-      { name: "React", icon: "/reactjs.svg" },
-      { name: "TypeScript", icon: "/typescript.svg" },
-      { name: "AI", icon: "/ai.svg" },
+      { name: "React", icon: "/adhavan-codebase/reactjs.svg" },
+      { name: "TypeScript", icon: "/adhavan-codebase/typescript.svg" },
+      { name: "AI", icon: "/adhavan-codebase/ai.svg" },
     ],
   },
   {
-    icon: "/favicon_fac.ico",
+    icon: "/adhavan-codebase/favicon_fac.ico",
     title: "Document Extraction API",
     description:
       "API that turns documents into structured data using Python, FastAPI and Azure Form Recognizer.",
     link: "#",
     tags: [
-      { name: "Python", icon: "/python.svg" },
-      { name: "FastAPI", icon: "/fastapi.svg" },
-      { name: "Azure", icon: "/azure.svg" },
+      { name: "Python", icon: "/adhavan-codebase/python.svg" },
+      { name: "FastAPI", icon: "/adhavan-codebase/fastapi.svg" },
+      { name: "Azure", icon: "/adhavan-codebase/azure.svg" },
     ],
   },
 ];

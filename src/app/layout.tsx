@@ -11,16 +11,16 @@ export const metadata = {
     title: "Adhavan T S B | Software Engineer & .NET Full Stack Developer",
     description:
       "Software Engineer with 2+ years of experience building enterprise applications with Angular, .NET, SQL Server and Microsoft Azure.",
-    url: "https://github.com/ADHAVANTSB",
+    url: "https://adhavantsb.github.io/adhavan-codebase/",
     siteName: "Adhavan T S B · Software Engineer",
     locale: "en_IN",
     type: "website",
   },
 
   icons: {
-    icon: "/favicon_dev.ico",
-    shortcut: "/favicon_dev.ico",
-    apple: "/apple-touch-favicon_dev.png",
+    icon: "/adhavan-codebase/favicon_dev.ico",
+    shortcut: "/adhavan-codebase/favicon_dev.ico",
+    apple: "/adhavan-codebase/apple-touch-favicon_dev.png",
   },
 };
 

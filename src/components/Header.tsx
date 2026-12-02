@@ -56,7 +56,7 @@ export default function Header() {
         >
           {/* LOGO */}
           <a
-            href="/"
+            href="/adhavan-codebase/"
             className="text-base font-semibold hover:text-neutral-400 transition-colors"
           >
             adhavan.dev
